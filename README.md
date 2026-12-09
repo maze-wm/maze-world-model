@@ -79,3 +79,15 @@ python src/rollout.py --head reg --steps 8
 ## License
 
 MIT
+
+## References
+
+The idea of a model that predicts the next observation and is then used for
+planning is prior work, not ours. This repository is a small, self-contained
+implementation of that idea on a toy task.
+
+- Ha, D. & Schmidhuber, J. (2018). *World Models.* arXiv:1803.10122
+- Hafner, D. et al. *Dreamer* series (2019-2023). arXiv:1912.01603, 2301.04104
+- LeCun, Y. (2022). *A Path Towards Autonomous Machine Intelligence.*
+  (joint-embedding predictive architecture, the same "predict the next state"
+  principle)
